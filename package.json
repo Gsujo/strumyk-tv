@@ -1,0 +1,11 @@
+{
+  "name": "strumyk-tv",
+  "version": "1.0.0",
+  "description": "Emotki 7TV, BTTV i FFZ w aplikacji Twitcha na telewizory Samsung (moduł TizenBrew)",
+  "packageType": "mods",
+  "appName": "Twitch + 7TV",
+  "websiteURL": "https://tizen.tv.twitch.tv/",
+  "main": "userScript.js",
+  "keys": ["MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaFastForward", "MediaRewind"],
+  "files": ["userScript.js"]
+}
